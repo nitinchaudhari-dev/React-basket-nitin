@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding-top: 40px;
+  margin:50;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image:url('https://media.wired.com/photos/5c9040ee4950d24718d6da99/1:1/w_1800,h_1800,c_limit/shoppingcart-1066110386.jpg') ;
+}
+
+/* ===== NAVBAR STYLES ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #256eec; /* Changed from blue to white */
+  border-bottom: 2px solid #e0e0e0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 10px;
+  z-index: 1000;
+}
+.navbar a,
+.navbar button {
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.veg-link {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+.veg-link:hover {
+  background-color: #c8e6c9;
+  transform: scale(1.05);
+}
+
+.nonveg-link {
+  background-color: #ffebee;
+  color: #c62828;
+}
+.nonveg-link:hover {
+  background-color: #ffcdd2;
+  transform: scale(1.05);
+}
+
+.chocolate {
+  background-color: #efebe9;
+  color: #4e342e;
+}
+.chocolate:hover {
+  background-color: #d7ccc8;
+  transform: scale(1.05);
+}
+
+.cart-link {
+  background-color: #fff8e1;
+  color: #ef6c00;
+}
+.cart-link:hover {
+  background-color: #ffe0b2;
+  transform: scale(1.05);
+}
+
+.Order {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+.Order:hover {
+  background-color: #bbdefb;
+  transform: scale(1.05);
+}
+
+.aboutus-link {
+  background-color: #ede7f6;
+  color: #512da8;
+}
+.aboutus-link:hover {
+  background-color: #d1c4e9;
+  transform: scale(1.05);
+}
+
+.contactus-link {
+  background-color: #e1f5fe;
+  color: #0277bd;
+}
+.contactus-link:hover {
+  background-color: #b3e5fc;
+  transform: scale(1.05);
+}
+
+.Signin {
+  background-color: #c8e6c9;
+  color: #1b5e20;
+}
+.Signin:hover {
+  background-color: #a5d6a7;
+  transform: scale(1.05);
+}
+
+/* ===== Logout Button Style ===== */
+.navbar button {
+  background-color: #ef5350;
+  color: #ffffff;
+}
+.navbar button:hover {
+  background-color: #d32f2f;
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .navbar a,
+  .navbar button {
+    width: 100%;
+    margin: 5px 0;
+    text-align: center;
+  }
+}
